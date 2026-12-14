@@ -1,0 +1,45 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.Python
+env/
+.venv/
+venv/
+ENV/
+
+# Test caches
+.pytest_cache/
+
+# Data files
+
+# Virtual environment
+.venv/
+
+# Editor files
+.vscode/
+*.swp
+Thumbs.db
+desktop.ini
+
+# Environment variables and API secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+
+# Generated logs
+*.log
+
+# Editor files
+.idea/
+.DS_Store
+
+data/*.csv
+!data/ward_data.csv
+
+# Generated cache files
+cache/
+.cache/
